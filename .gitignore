@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+
+# Private credentials
+.streamlit/secrets.toml
+.env.*
+*.pem
+*.key
+
+# Local backups
+*backup*
+app_before_*.py
+translation_before_*.py
+*.tmp
+
+# Private research data
+research_library/
+research_library_backup*/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+
+# Unidentified local file
+/st
